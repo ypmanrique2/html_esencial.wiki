@@ -1,4 +1,4 @@
-# 💫 About Me:
+[# 💫 About Me:
 I am currently working at Pear Solutions and looking to collaborate on HTML5, CSS3 and JavaScript web pages; I'm looking for help with gamification in Phaser 3 and I'm currently learning React; ask me about Angular and I'm made of fun programming MEAN (Mongo, Express, Angular and Node)
 
 
@@ -24,4 +24,4 @@ I am currently working at Pear Solutions and looking to collaborate on HTML5, CS
 ---
 [![](https://visitcount.itsvg.in/api?id=ypmanrique2&icon=2&color=3)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->](https://github.com/ypmanrique2/html_esencial/wiki)
